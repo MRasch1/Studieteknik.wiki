@@ -1,2 +1,2 @@
 # Studieteknik
-### Se målpind
+### Se målpind [!](https://github.com/MRasch1/Studieteknik.wiki.git)
