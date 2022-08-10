@@ -8,3 +8,9 @@
 #### [Blockquotes](https://github.com/MRasch1/Studieteknik/wiki/Blockquotes)
 #### [Lists](https://github.com/MRasch1/Studieteknik/wiki/Lists)
 #### [Paragraphs](https://github.com/MRasch1/Studieteknik/wiki/Paragraphs)
+
+Softwareudviklingsmodeller:
+
+* 
+* 
+* 
