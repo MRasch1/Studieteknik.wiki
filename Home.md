@@ -11,6 +11,6 @@
 
 Softwareudviklingsmodeller:
 
-* 
-* 
-* 
+* Det første scenarie ville gøre godt af vandfaldsmodellen fordi det er til eget brug af firmaet.
+* Det andet scenarie kan bruge af agile fordi så kan det få en dialog med spillerne som skal bruge af deres produkt.
+* Det tredje scenarie kan man starte med vandfaldsmodellen og så når projektet er færdigt kunne man bevæge sig ud i agile for at se om det er bedre.
