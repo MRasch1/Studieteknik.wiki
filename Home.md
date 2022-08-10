@@ -9,6 +9,8 @@
 #### [Lists](https://github.com/MRasch1/Studieteknik/wiki/Lists)
 #### [Paragraphs](https://github.com/MRasch1/Studieteknik/wiki/Paragraphs)
 
+#### [Fremlægnings noter](https://github.com/MRasch1/Studieteknik/wiki/Fremlægnings-noter)
+
 Softwareudviklingsmodeller:
 
 * Det første scenarie ville gøre godt af vandfaldsmodellen fordi det er til eget brug af firmaet.
