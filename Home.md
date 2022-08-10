@@ -15,4 +15,8 @@ Softwareudviklingsmodeller:
 * Det andet scenarie kan bruge af agile fordi så kan det få en dialog med spillerne som skal bruge af deres produkt.
 * Det tredje scenarie kan man starte med vandfaldsmodellen og så når projektet er færdigt kunne man bevæge sig ud i agile for at se om det er bedre.
 
+Agile værktøj i vandfaldsmodellen:
+
+Måske kunne man efter design i vandfaldsmodellen, begynde at have en dialog med kunden om de syntes at det går den vej som de havde forventet i deres hoved, og så ligesom gå ud fra der med hvad der skal gøres med projektet.
+
 ### [My Burndown Chart](https://github.com/users/MRasch1/projects/1/views/1)
