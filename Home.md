@@ -22,3 +22,5 @@ Agile værktøj i vandfaldsmodellen:
 Måske kunne man efter design i vandfaldsmodellen, begynde at have en dialog med kunden om de syntes at det går den vej som de havde forventet i deres hoved, og så ligesom gå ud fra der med hvad der skal gøres med projektet.
 
 ### [My Burndown Chart](https://github.com/users/MRasch1/projects/1/views/1)
+
+### [Design af UI](https://github.com/MRasch1/Studieteknik/wiki/Design-af-UI)
