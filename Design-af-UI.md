@@ -1,0 +1,4 @@
+![Use case](https://user-images.githubusercontent.com/97102126/184095570-620722f1-d231-4024-bbff-bdd308a5bbb5.png)
+
+<img width="479" alt="Beskrivelse til use-case billede" src="https://user-images.githubusercontent.com/97102126/184095579-0b3d5ed9-ac97-4ec7-8d29-6ae386ad4d00.png">
+
